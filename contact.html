@@ -2,7 +2,7 @@
 使用设备：
 所在地区：
 想看的频道：</textarea><button id="copy" type="button">复制咨询内容</button> <span role="status" id="copy-status"></span></section></main><script>
-const names=Object.freeze({gotv:'GOTV 标准版',gotv4k:'GOTV 标准版加 4K',tianmaa:'天码直播（A套餐）',tianmab:'天码直播（B套餐）',tianmac:'天码直播（C套餐）',jworld:'JWorld',newhome:'New Home',hditv:'HDITV',hdf:'高清直播（全开）',hdb:'高清直播（基本版）',qt:'晴天'});
+const names=Object.freeze({gotv:'GOTV 标准版',gotv4k:'GOTV 标准版加 4K',tianmaa:'天码直播（A套餐）',tianmab:'天码直播（B套餐）',tianmac:'天码直播（C套餐）',jworld:'JWorld',yunyou:'云游 TV',newhome:'New Home',hditv:'HDITV',hdf:'高清直播（全开）',hdb:'高清直播（基本版）',qt:'晴天'});
 const plan=new URLSearchParams(location.search).get('plan');
 const msg=document.getElementById('message');
 if(Object.prototype.hasOwnProperty.call(names,plan)){document.getElementById('context').textContent='当前咨询：'+names[plan];document.getElementById('back').href='./?plan='+encodeURIComponent(plan);msg.value=msg.value.replace('GOHDTV 套餐',names[plan]);}
